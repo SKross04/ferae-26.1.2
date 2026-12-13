@@ -1,0 +1,19 @@
+Ferae art and sound licence
+
+Copyright (c) 2026 Skross04. All Rights Reserved.
+
+This covers everything in Ferae that isn't code:
+- textures, models and animations (src/main/resources/assets/ferae/textures, geo, animations)
+- the logo, icon and banners
+- my own sound recordings
+- the source files in the art/ folder
+
+You may NOT copy, change, redistribute or reuse these in other projects without my written permission.
+
+You MAY:
+- use them as part of the official, unchanged Ferae mod, including in modpacks
+- show them in videos, streams and screenshots
+- make resource packs that replace them
+
+Downloaded sounds keep their own licences; see CREDITS.md.
+The source code is licensed separately under the MIT License (see LICENSE).
