@@ -1,13 +1,3 @@
 {
-  "itemGroup.ferae": "Example Mod Tab",
-  "block.ferae.example_block": "Example Block",
-  "item.ferae.example_item": "Example Item",
 
-  "ferae.configuration.title": "Ferae Configs",
-  "ferae.configuration.section.ferae.common.toml": "Ferae Configs",
-  "ferae.configuration.section.ferae.common.toml.title": "Ferae Configs",
-  "ferae.configuration.items": "Item List",
-  "ferae.configuration.logDirtBlock": "Log Dirt Block",
-  "ferae.configuration.magicNumberIntroduction": "Magic Number Text",
-  "ferae.configuration.magicNumber": "Magic Number"
 }
